@@ -710,3 +710,5 @@ Possible Schemas:
 		https://lexbor.com/
 	provost - archiver unpacker
 		https://provost.unlimitedweb.space/
+	utf8dfa - a better utf8 automaton
+		https://orlp.net/blog/utf8-dfa/
